@@ -39,126 +39,126 @@
   <!-- X Grid -->
   
         <line x1="60.00" y1="80" x2="60.00" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="60.00" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 13</text>
+        <text x="60.00" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 20</text>
       
         <line x1="191.67" y1="80" x2="191.67" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="191.67" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 18</text>
+        <text x="191.67" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 25</text>
       
         <line x1="323.33" y1="80" x2="323.33" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="323.33" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 23</text>
+        <text x="323.33" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 30</text>
       
         <line x1="455.00" y1="80" x2="455.00" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="455.00" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Nov 28</text>
+        <text x="455.00" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 5</text>
       
         <line x1="586.67" y1="80" x2="586.67" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="586.67" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 3</text>
+        <text x="586.67" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 10</text>
       
         <line x1="718.33" y1="80" x2="718.33" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="718.33" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 8</text>
+        <text x="718.33" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 15</text>
       
         <line x1="850.00" y1="80" x2="850.00" y2="350.00" stroke="#5bcdec" stroke-opacity="0.1" stroke-dasharray="3,3" />
-        <text x="850.00" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 13</text>
+        <text x="850.00" y="372.00" text-anchor="middle" fill="#5bcdec" font-size="11" font-family="'Segoe UI', Ubuntu, sans-serif" opacity="0.8">Dec 20</text>
       
 
   <!-- Area Fill -->
-  <path d="M 60.00,215.00 C 64.39,237.50 77.56,338.75 86.33,350.00 C 95.11,361.25 103.89,282.50 112.67,282.50 C 121.44,282.50 130.22,338.75 139.00,350.00 C 147.78,361.25 156.56,361.25 165.33,350.00 C 174.11,338.75 182.89,305.00 191.67,282.50 C 200.44,260.00 209.22,203.75 218.00,215.00 C 226.78,226.25 235.56,327.50 244.33,350.00 C 253.11,372.50 261.89,361.25 270.67,350.00 C 279.44,338.75 288.22,282.50 297.00,282.50 C 305.78,282.50 314.56,338.75 323.33,350.00 C 332.11,361.25 340.89,350.00 349.67,350.00 C 358.44,350.00 367.22,350.00 376.00,350.00 C 384.78,350.00 393.56,350.00 402.33,350.00 C 411.11,350.00 419.89,350.00 428.67,350.00 C 437.44,350.00 446.22,361.25 455.00,350.00 C 463.78,338.75 472.56,282.50 481.33,282.50 C 490.11,282.50 498.89,338.75 507.67,350.00 C 516.44,361.25 525.22,350.00 534.00,350.00 C 542.78,350.00 551.56,350.00 560.33,350.00 C 569.11,350.00 577.89,350.00 586.67,350.00 C 595.44,350.00 604.22,350.00 613.00,350.00 C 621.78,350.00 630.56,361.25 639.33,350.00 C 648.11,338.75 656.89,282.50 665.67,282.50 C 674.44,282.50 683.22,338.75 692.00,350.00 C 700.78,361.25 709.56,350.00 718.33,350.00 C 727.11,350.00 735.89,350.00 744.67,350.00 C 753.44,350.00 762.22,350.00 771.00,350.00 C 779.78,350.00 788.56,350.00 797.33,350.00 C 806.11,350.00 814.89,350.00 823.67,350.00 C 832.44,350.00 845.61,350.00 850.00,350.00 L 850.00,350.00 L 60.00,350.00 Z" fill="url(#areaGradient)" />
+  <path d="M 60.00,350.00 C 64.39,350.00 77.56,361.25 86.33,350.00 C 95.11,338.75 103.89,282.50 112.67,282.50 C 121.44,282.50 130.22,338.75 139.00,350.00 C 147.78,361.25 156.56,350.00 165.33,350.00 C 174.11,350.00 182.89,350.00 191.67,350.00 C 200.44,350.00 209.22,350.00 218.00,350.00 C 226.78,350.00 235.56,350.00 244.33,350.00 C 253.11,350.00 261.89,361.25 270.67,350.00 C 279.44,338.75 288.22,282.50 297.00,282.50 C 305.78,282.50 314.56,338.75 323.33,350.00 C 332.11,361.25 340.89,350.00 349.67,350.00 C 358.44,350.00 367.22,350.00 376.00,350.00 C 384.78,350.00 393.56,350.00 402.33,350.00 C 411.11,350.00 419.89,350.00 428.67,350.00 C 437.44,350.00 446.22,361.25 455.00,350.00 C 463.78,338.75 472.56,282.50 481.33,282.50 C 490.11,282.50 498.89,338.75 507.67,350.00 C 516.44,361.25 525.22,350.00 534.00,350.00 C 542.78,350.00 551.56,350.00 560.33,350.00 C 569.11,350.00 577.89,350.00 586.67,350.00 C 595.44,350.00 604.22,350.00 613.00,350.00 C 621.78,350.00 630.56,361.25 639.33,350.00 C 648.11,338.75 656.89,282.50 665.67,282.50 C 674.44,282.50 683.22,338.75 692.00,350.00 C 700.78,361.25 709.56,350.00 718.33,350.00 C 727.11,350.00 735.89,350.00 744.67,350.00 C 753.44,350.00 762.22,350.00 771.00,350.00 C 779.78,350.00 788.56,350.00 797.33,350.00 C 806.11,350.00 814.89,350.00 823.67,350.00 C 832.44,350.00 845.61,350.00 850.00,350.00 L 850.00,350.00 L 60.00,350.00 Z" fill="url(#areaGradient)" />
 
   <!-- Line Chart -->
-  <path d="M 60.00,215.00 C 64.39,237.50 77.56,338.75 86.33,350.00 C 95.11,361.25 103.89,282.50 112.67,282.50 C 121.44,282.50 130.22,338.75 139.00,350.00 C 147.78,361.25 156.56,361.25 165.33,350.00 C 174.11,338.75 182.89,305.00 191.67,282.50 C 200.44,260.00 209.22,203.75 218.00,215.00 C 226.78,226.25 235.56,327.50 244.33,350.00 C 253.11,372.50 261.89,361.25 270.67,350.00 C 279.44,338.75 288.22,282.50 297.00,282.50 C 305.78,282.50 314.56,338.75 323.33,350.00 C 332.11,361.25 340.89,350.00 349.67,350.00 C 358.44,350.00 367.22,350.00 376.00,350.00 C 384.78,350.00 393.56,350.00 402.33,350.00 C 411.11,350.00 419.89,350.00 428.67,350.00 C 437.44,350.00 446.22,361.25 455.00,350.00 C 463.78,338.75 472.56,282.50 481.33,282.50 C 490.11,282.50 498.89,338.75 507.67,350.00 C 516.44,361.25 525.22,350.00 534.00,350.00 C 542.78,350.00 551.56,350.00 560.33,350.00 C 569.11,350.00 577.89,350.00 586.67,350.00 C 595.44,350.00 604.22,350.00 613.00,350.00 C 621.78,350.00 630.56,361.25 639.33,350.00 C 648.11,338.75 656.89,282.50 665.67,282.50 C 674.44,282.50 683.22,338.75 692.00,350.00 C 700.78,361.25 709.56,350.00 718.33,350.00 C 727.11,350.00 735.89,350.00 744.67,350.00 C 753.44,350.00 762.22,350.00 771.00,350.00 C 779.78,350.00 788.56,350.00 797.33,350.00 C 806.11,350.00 814.89,350.00 823.67,350.00 C 832.44,350.00 845.61,350.00 850.00,350.00" fill="none" stroke="#5bcdec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" />
+  <path d="M 60.00,350.00 C 64.39,350.00 77.56,361.25 86.33,350.00 C 95.11,338.75 103.89,282.50 112.67,282.50 C 121.44,282.50 130.22,338.75 139.00,350.00 C 147.78,361.25 156.56,350.00 165.33,350.00 C 174.11,350.00 182.89,350.00 191.67,350.00 C 200.44,350.00 209.22,350.00 218.00,350.00 C 226.78,350.00 235.56,350.00 244.33,350.00 C 253.11,350.00 261.89,361.25 270.67,350.00 C 279.44,338.75 288.22,282.50 297.00,282.50 C 305.78,282.50 314.56,338.75 323.33,350.00 C 332.11,361.25 340.89,350.00 349.67,350.00 C 358.44,350.00 367.22,350.00 376.00,350.00 C 384.78,350.00 393.56,350.00 402.33,350.00 C 411.11,350.00 419.89,350.00 428.67,350.00 C 437.44,350.00 446.22,361.25 455.00,350.00 C 463.78,338.75 472.56,282.50 481.33,282.50 C 490.11,282.50 498.89,338.75 507.67,350.00 C 516.44,361.25 525.22,350.00 534.00,350.00 C 542.78,350.00 551.56,350.00 560.33,350.00 C 569.11,350.00 577.89,350.00 586.67,350.00 C 595.44,350.00 604.22,350.00 613.00,350.00 C 621.78,350.00 630.56,361.25 639.33,350.00 C 648.11,338.75 656.89,282.50 665.67,282.50 C 674.44,282.50 683.22,338.75 692.00,350.00 C 700.78,361.25 709.56,350.00 718.33,350.00 C 727.11,350.00 735.89,350.00 744.67,350.00 C 753.44,350.00 762.22,350.00 771.00,350.00 C 779.78,350.00 788.56,350.00 797.33,350.00 C 806.11,350.00 814.89,350.00 823.67,350.00 C 832.44,350.00 845.61,350.00 850.00,350.00" fill="none" stroke="#5bcdec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" />
 
   <!-- Points -->
   
-      <circle cx="60.00" cy="215.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 13: 2 contributions</title>
-      </circle>
-      <circle cx="86.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 14: 0 contributions</title>
-      </circle>
-      <circle cx="112.67" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 15: 1 contribution</title>
-      </circle>
-      <circle cx="139.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 16: 0 contributions</title>
-      </circle>
-      <circle cx="165.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 17: 0 contributions</title>
-      </circle>
-      <circle cx="191.67" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 18: 1 contribution</title>
-      </circle>
-      <circle cx="218.00" cy="215.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Nov 19: 2 contributions</title>
-      </circle>
-      <circle cx="244.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="60.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 20: 0 contributions</title>
       </circle>
-      <circle cx="270.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="86.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 21: 0 contributions</title>
       </circle>
-      <circle cx="297.00" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="112.67" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 22: 1 contribution</title>
       </circle>
-      <circle cx="323.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="139.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 23: 0 contributions</title>
       </circle>
-      <circle cx="349.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="165.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 24: 0 contributions</title>
       </circle>
-      <circle cx="376.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="191.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 25: 0 contributions</title>
       </circle>
-      <circle cx="402.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="218.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 26: 0 contributions</title>
       </circle>
-      <circle cx="428.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="244.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 27: 0 contributions</title>
       </circle>
-      <circle cx="455.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="270.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 28: 0 contributions</title>
       </circle>
-      <circle cx="481.33" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="297.00" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 29: 1 contribution</title>
       </circle>
-      <circle cx="507.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="323.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Nov 30: 0 contributions</title>
       </circle>
-      <circle cx="534.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="349.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 1: 0 contributions</title>
       </circle>
-      <circle cx="560.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="376.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 2: 0 contributions</title>
       </circle>
-      <circle cx="586.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="402.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 3: 0 contributions</title>
       </circle>
-      <circle cx="613.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="428.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 4: 0 contributions</title>
       </circle>
-      <circle cx="639.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="455.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 5: 0 contributions</title>
       </circle>
-      <circle cx="665.67" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="481.33" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 6: 1 contribution</title>
       </circle>
-      <circle cx="692.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="507.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 7: 0 contributions</title>
       </circle>
-      <circle cx="718.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="534.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 8: 0 contributions</title>
       </circle>
-      <circle cx="744.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="560.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 9: 0 contributions</title>
       </circle>
-      <circle cx="771.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="586.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 10: 0 contributions</title>
       </circle>
-      <circle cx="797.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="613.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 11: 0 contributions</title>
       </circle>
-      <circle cx="823.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+      <circle cx="639.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
         <title>Dec 12: 0 contributions</title>
       </circle>
+      <circle cx="665.67" cy="282.50" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 13: 1 contribution</title>
+      </circle>
+      <circle cx="692.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 14: 0 contributions</title>
+      </circle>
+      <circle cx="718.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 15: 0 contributions</title>
+      </circle>
+      <circle cx="744.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 16: 0 contributions</title>
+      </circle>
+      <circle cx="771.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 17: 0 contributions</title>
+      </circle>
+      <circle cx="797.33" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 18: 0 contributions</title>
+      </circle>
+      <circle cx="823.67" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
+        <title>Dec 19: 0 contributions</title>
+      </circle>
       <circle cx="850.00" cy="350.00" r="3.5" fill="#ffffff" stroke="#5bcdec" stroke-width="2">
-        <title>Dec 13: 0 contributions</title>
+        <title>Dec 20: 0 contributions</title>
       </circle>
 </svg>
